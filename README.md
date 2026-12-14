@@ -2,6 +2,8 @@
 
 Trame est un outil local de présentation et de documentation visuelle. Il permet de composer une page avec des textes et des médias, de la présenter avec des notes séparées, puis de la publier sous forme de site statique.
 
+**[Lire le mode d’emploi détaillé : icône → action → résultat](docs/MODE-D-EMPLOI.md)**
+
 ## Démarrer
 
 1. Installe [Node.js](https://nodejs.org/) dans une version compatible avec ton système.
