@@ -24,14 +24,14 @@ Clique sur une icône pour ouvrir son panneau sous la mosaïque. Un autre menu l
 
 | Icône et libellé | Action → résultat |
 | --- | --- |
-| Feuille — **Page** | Régler le format, la hauteur, le thème et les espaces du document. |
-| Carré avec un plus — **Ajouter un bloc** | Insérer du texte, un média, une forme ou un fichier. |
-| Paysage — **Médias** | Parcourir les fichiers de `media/` et les déposer sur la page. |
-| Cadre avec un pointeur — **Sélection** | Modifier le bloc sélectionné ou organiser plusieurs blocs. |
-| Couches superposées — **Éléments** | Retrouver et sélectionner un bloc par son nom et son ordre d’empilement. |
-| Deux flèches — **Import / Export** | Ouvrir un JSON, garder une sauvegarde ou préparer une publication web. |
-| Cadre dans une page — **Navigation** | Se déplacer dans la page à partir d’une miniature et zoomer en édition. |
-| Terminal — **Serveur** | Retrouver la commande de démarrage et les adresses de l’éditeur et de la présentation. |
+| ![](icones/page.svg) **Page** | Régler le format, la hauteur, le thème et les espaces du document. |
+| ![](icones/ajouter.svg) **Ajouter un bloc** | Insérer du texte, un média, une forme ou un fichier. |
+| ![](icones/medias.svg) **Médias** | Parcourir les fichiers de `media/` et les déposer sur la page. |
+| ![](icones/selection.svg) **Sélection** | Modifier le bloc sélectionné ou organiser plusieurs blocs. |
+| ![](icones/elements.svg) **Éléments** | Retrouver et sélectionner un bloc par son nom et son ordre d’empilement. |
+| ![](icones/import-export.svg) **Import / Export** | Ouvrir un JSON, garder une sauvegarde ou préparer une publication web. |
+| ![](icones/navigation.svg) **Navigation** | Se déplacer dans la page à partir d’une miniature et zoomer en édition. |
+| ![](icones/serveur.svg) **Serveur** | Retrouver la commande de démarrage et les adresses de l’éditeur et de la présentation. |
 
 ### Page : régler le document
 
@@ -74,13 +74,13 @@ Clique sur le bloc dans la page ou sur son nom dans **Éléments**, puis ouvre *
 
 | Icône et libellé | Action → résultat |
 | --- | --- |
-| Quatre flèches — **Position** | Régler **X / Y** et **Largeur / Hauteur** (la hauteur des textes s’adapte à leur contenu). **Centrer H**, **Centrer V** et **Centrer page** centrent dans la zone visible. **Devant / Derrière** déplacent la sélection dans l’ordre des couches. |
-| Lettre i — **Informations** | Renommer le bloc et modifier son contenu ou ses réglages spécifiques ; voir le détail ci-dessous. Le nom interne sert surtout à retrouver le bloc dans **Éléments**. |
-| Lettres — **Typographie** | Pour les textes : choisir la **police**, la **casse**, la **taille**, l’**interlettrage** (distance entre lettres), l’**alignement** (gauche, centre, droite ou justifié), l’**interligne** et la **couleur**. |
-| Angles croisés — **Recadrage** | Pour une image : activer le recadrage, régler le **zoom** et les **décalages** horizontal et vertical. Sur la page, **crop** active le déplacement de l’image dans son cadre ; **ok** le termine. **Ajuster le cadre à l’image** adapte le cadre aux proportions de la source ; **Réinitialiser le crop** désactive et remet le recadrage à zéro. |
-| Carré en pointillés — **Transformation** | Pour une image : régler la rotation, appliquer un miroir horizontal ou vertical, ou régler l’opacité. Utiliser **−90° / +90°** pour un quart de tour et **Réinit. rotation/miroir** pour revenir à l’orientation d’origine sans modifier l’opacité. |
-| Maillons — **Hyperlien** | Associer une adresse au bloc et choisir si elle s’ouvre dans un nouvel onglet. Le lien est actif en présentation, pas pendant le déplacement d’un bloc dans l’éditeur. Pour un bloc **Fichier**, utilise plutôt son adresse de fichier. |
-| Feuille de notes — **Notes de présentation** | Écrire un commentaire visible dans la fenêtre du présentateur, mais pas dans la page projetée ni dans les données de l’export web. |
+| ![](icones/position.svg) **Position** | Régler **X / Y** et **Largeur / Hauteur** (la hauteur des textes s’adapte à leur contenu). **Centrer H**, **Centrer V** et **Centrer page** centrent dans la zone visible. **Devant / Derrière** déplacent la sélection dans l’ordre des couches. |
+| ![](icones/informations.svg) **Informations** | Renommer le bloc et modifier son contenu ou ses réglages spécifiques ; voir le détail ci-dessous. Le nom interne sert surtout à retrouver le bloc dans **Éléments**. |
+| ![](icones/typographie.svg) **Typographie** | Pour les textes : choisir la **police**, la **casse**, la **taille**, l’**interlettrage** (distance entre lettres), l’**alignement** (gauche, centre, droite ou justifié), l’**interligne** et la **couleur**. |
+| ![](icones/recadrage.svg) **Recadrage** | Pour une image : activer le recadrage, régler le **zoom** et les **décalages** horizontal et vertical. Sur la page, **crop** active le déplacement de l’image dans son cadre ; **ok** le termine. **Ajuster le cadre à l’image** adapte le cadre aux proportions de la source ; **Réinitialiser le crop** désactive et remet le recadrage à zéro. |
+| ![](icones/transformation.svg) **Transformation** | Pour une image : régler la rotation, appliquer un miroir horizontal ou vertical, ou régler l’opacité. Utiliser **−90° / +90°** pour un quart de tour et **Réinit. rotation/miroir** pour revenir à l’orientation d’origine sans modifier l’opacité. |
+| ![](icones/hyperlien.svg) **Hyperlien** | Associer une adresse au bloc et choisir si elle s’ouvre dans un nouvel onglet. Le lien est actif en présentation, pas pendant le déplacement d’un bloc dans l’éditeur. Pour un bloc **Fichier**, utilise plutôt son adresse de fichier. |
+| ![](icones/notes.svg) **Notes de présentation** | Écrire un commentaire visible dans la fenêtre du présentateur, mais pas dans la page projetée ni dans les données de l’export web. |
 
 #### Détail des réglages dans Informations
 
