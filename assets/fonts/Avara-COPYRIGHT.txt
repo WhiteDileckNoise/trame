@@ -1,0 +1,10 @@
+Avara Bold
+
+Copyright notice embedded in the font and recorded in its source:
+Created by Raphael Bastide with FontForge 2.0 (http://fontforge.sf.net). Edited by Wei Huang and Lucas Le Bihan
+
+The Avara project also credits Jeremy Landes and Walid Bouchouchi.
+Source: https://gitlab.com/velvetyne/Avara
+
+This font is released under the SIL Open Font License 1.1.
+See SIL-OFL-1.1.txt.

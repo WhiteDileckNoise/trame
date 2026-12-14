@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Presentation scrollable</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-mode="presentation">
+    <main id="presentation-shell" class="presentation-shell">
+      <button id="open-notes-window" type="button" class="presentation-notes-button secondary">
+        Notes
+      </button>
+      <div id="page-stage" class="page-stage presentation-stage">
+        <div id="page-canvas" class="page-surface page-surface--presentation"></div>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

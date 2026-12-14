@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notes presentation</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-mode="notes">
+    <main id="notes-shell" class="notes-shell">
+      <div class="notes-presenter-layout">
+        <aside class="notes-page-panel" aria-label="Apercu de la presentation">
+          <div class="notes-page-panel__header">
+            <span>Apercu de la page</span>
+            <small>Faire defiler pour piloter la presentation</small>
+          </div>
+          <div id="notes-preview-scroll" class="notes-preview-scroll">
+            <div id="notes-preview-stage" class="notes-preview-stage">
+              <div id="notes-preview-canvas" class="notes-preview-canvas"></div>
+              <div id="notes-preview-viewport" class="notes-preview-viewport" aria-hidden="true"></div>
+            </div>
+          </div>
+        </aside>
+
+        <section class="notes-content">
+          <header class="notes-header">
+            <p class="notes-kicker">Notes presentation</p>
+            <h1 id="notes-course-title">Notes de presentation</h1>
+            <p id="notes-course-subtitle" class="notes-subtitle"></p>
+            <div class="notes-toolbar">
+              <div class="notes-toolbar__inner">
+                <span class="notes-toolbar__label">Taille du texte</span>
+                <div class="notes-font-controls" role="group" aria-label="Taille du texte des notes">
+                  <button
+                    id="notes-font-decrease"
+                    class="secondary notes-font-button"
+                    type="button"
+                    aria-label="Diminuer la taille du texte"
+                  >
+                    A-
+                  </button>
+                  <output id="notes-font-size-value" class="notes-font-value" aria-live="polite">15 px</output>
+                  <button
+                    id="notes-font-increase"
+                    class="secondary notes-font-button"
+                    type="button"
+                    aria-label="Augmenter la taille du texte"
+                  >
+                    A+
+                  </button>
+                </div>
+              </div>
+            </div>
+          </header>
+
+          <section id="notes-list" class="notes-list"></section>
+        </section>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

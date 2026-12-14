@@ -1,0 +1,13 @@
+.DS_Store
+._*
+Thumbs.db
+node_modules/
+/dist/
+/media/*
+!/media/.gitkeep
+!/media/DEPOSEZ-VOS-MEDIAS-ICI.txt
+*.zip
+*.log
+.env
+.env.*
+course.json

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "title": "Prise en main de Trame",
+    "subtitle": "Un document de test sans média externe",
+    "courseFolder": { "name": "trame-exemple", "path": "" },
+    "pageWidth": 1200,
+    "pageHeight": 1600,
+    "background": "#0f0f10",
+    "surface": "#121212",
+    "foreground": "#f7f0e1",
+    "accent": "#f08c46"
+  },
+  "elements": [
+    { "id": "exemple-titre", "type": "title", "name": "Titre", "content": "Prise en main", "x": 100, "y": 120, "width": 1000, "fontSize": 72, "z": 1 },
+    { "id": "exemple-texte", "type": "text", "name": "Paragraphe", "content": "Ce document sert à vérifier l’édition, la sauvegarde et l’export.", "x": 100, "y": 300, "width": 780, "fontSize": 28, "z": 2, "notes": "NOTE_TEST_TRAME : cette note ne doit pas figurer dans l’export web." }
+  ]
+}

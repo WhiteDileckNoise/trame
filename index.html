@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trame</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-mode="editor">
+    <div class="editor-shell">
+      <aside id="sidebar" class="sidebar">
+        <header class="sidebar-header">
+          <div>
+            <h1>Trame</h1>
+          </div>
+          <div class="sidebar-header-actions">
+            <button id="hide-sidebar" type="button" class="secondary">Masquer</button>
+            <button id="open-presentation" type="button" class="secondary">Presentation</button>
+          </div>
+        </header>
+
+        <section class="sidebar-section">
+          <h2>Dossier</h2>
+          <label>
+            <span>Nom</span>
+            <input id="course-folder-name" type="text" placeholder="Real-Web" />
+          </label>
+          <label>
+            <span>Chemin du dossier</span>
+            <textarea id="course-folder-path" rows="3"></textarea>
+          </label>
+          <div class="inline-actions">
+            <button id="copy-course-path" type="button" class="secondary">Copier le chemin</button>
+            <button id="prepare-save" type="button" class="secondary">Preparer la sauvegarde</button>
+          </div>
+        </section>
+
+        <nav class="sidebar-menu" aria-label="Menus de l’éditeur">
+          <button type="button" class="secondary" aria-controls="menu-page" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg><span>Page</span>
+          </button>
+          <button type="button" class="secondary" aria-controls="menu-add" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M12 8v8m-4-4h8"/></svg><span>Ajouter un bloc</span>
+          </button>
+          <button type="button" class="secondary" aria-controls="menu-media" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="9" r="1.5"/><path d="m3 17 5-4 4 3 4-5 5 5"/></svg><span>Médias</span>
+          </button>
+          <button type="button" class="secondary" aria-controls="menu-selection" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5m0 6v5h-5m-6 0H4v-5m5-6 7 3-3 1-1 3z"/></svg><span>Sélection</span>
+          </button>
+          <button type="button" class="secondary" aria-controls="menu-layers" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 8 9-4 9 4-9 4zM3 12l9 4 9-4M3 16l9 4 9-4"/></svg><span>Éléments</span>
+          </button>
+          <button type="button" class="secondary" aria-controls="menu-actions" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3v13m-4-4 4 4 4-4M16 16V3m-4 4 4-4 4 4M4 21h16"/></svg><span>Import / Export</span>
+          </button>
+          <button id="toggle-navigator" type="button" class="secondary" aria-controls="editor-navigator" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><rect x="8" y="8" width="8" height="6" rx="1"/><path d="M12 8V6m0 10v-2"/></svg><span>Navigation</span>
+          </button>
+          <button type="button" class="secondary" aria-controls="menu-help" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m7 9 3 3-3 3m6 0h4"/></svg><span>Serveur</span>
+          </button>
+        </nav>
+
+        <section id="editor-navigator" class="editor-navigator" aria-label="Navigation dans la page" hidden>
+          <svg id="navigator-map" tabindex="0" role="group" aria-label="Miniature de la page. Utilise les flèches pour te déplacer.">
+            <rect id="navigator-paper"></rect>
+            <g id="navigator-blocks"></g>
+            <rect id="navigator-viewport" vector-effect="non-scaling-stroke"></rect>
+          </svg>
+          <div class="navigator-controls">
+            <button id="navigator-zoom-out" class="secondary" type="button" aria-label="Réduire le zoom">−</button>
+            <output id="navigator-scale"></output>
+            <button id="navigator-zoom-in" class="secondary" type="button" aria-label="Augmenter le zoom">+</button>
+            <button id="navigator-fit" class="secondary" type="button" title="Revenir à la largeur ajustée">Ajuster</button>
+          </div>
+        </section>
+
+        <section id="menu-page" class="sidebar-section sidebar-menu-panel" hidden>
+          <h2>Page</h2>
+          <label>
+            <span>Titre du document</span>
+            <input id="page-title" type="text" />
+          </label>
+          <label>
+            <span>Sous-titre</span>
+            <textarea id="page-subtitle" rows="3"></textarea>
+          </label>
+          <div class="split-grid">
+            <label>
+              <span>Largeur de reference</span>
+              <input id="page-width" type="number" min="640" max="1920" step="10" />
+            </label>
+            <label>
+              <span>Hauteur actuelle</span>
+              <input id="page-height" type="number" min="1200" step="50" />
+            </label>
+          </div>
+          <div class="split-grid">
+            <label>
+              <span>Mode responsive</span>
+              <select id="page-responsive-mode">
+                <option value="full">Pleine largeur</option>
+                <option value="reading">Largeur de lecture</option>
+              </select>
+            </label>
+            <label>
+              <span>Largeur max lecture</span>
+              <input id="page-reading-width" type="number" min="900" max="2400" step="10" />
+            </label>
+          </div>
+          <div class="inline-actions">
+            <button id="extend-page" type="button" class="secondary">Ajouter 800 px</button>
+            <button id="shrink-page" type="button" class="secondary">Retirer 400 px</button>
+          </div>
+          <div class="page-space-controls">
+            <label>
+              <span>Hauteur a inserer ou retirer</span>
+              <input id="page-space-amount" type="number" min="50" step="50" value="800" />
+            </label>
+            <div class="inline-actions page-space-actions">
+              <button id="insert-page-space" type="button" class="secondary">Inserer ici</button>
+              <button id="remove-page-space" type="button" class="secondary">Retirer ici</button>
+              <button id="insert-space-before-selection" type="button" class="secondary">
+                Inserer avant la selection
+              </button>
+            </div>
+            <p class="status-text">Choisis une action puis clique sur la page. Echap annule.</p>
+          </div>
+          <div class="color-grid">
+            <label>
+              <span>Fond</span>
+              <input id="page-background" type="color" />
+            </label>
+            <label>
+              <span>Texte</span>
+              <input id="page-foreground" type="color" />
+            </label>
+            <label>
+              <span>Accent</span>
+              <input id="page-accent" type="color" />
+            </label>
+            <label>
+              <span>Surface</span>
+              <input id="page-surface-color" type="color" />
+            </label>
+          </div>
+          <p class="status-text">
+            La page garde une largeur de conception fixe, mais s adapte de facon responsive a
+            l ecran pendant l edition et la presentation.
+          </p>
+        </section>
+
+        <section id="menu-add" class="sidebar-section sidebar-menu-panel" hidden>
+          <h2>Ajouter un bloc</h2>
+          <div class="library-grid">
+            <button data-add-type="title" type="button">Titre</button>
+            <button data-add-type="text" type="button">Paragraphe</button>
+            <button data-add-type="caption" type="button">Legende</button>
+            <button data-add-type="image" type="button">Image</button>
+            <button data-add-type="shape" type="button">Forme</button>
+            <button data-add-type="shape" data-shape-kind="line" type="button">Ligne</button>
+            <button data-add-type="gallery" type="button">Galerie</button>
+            <button data-add-type="video" type="button">Video</button>
+            <button data-add-type="audio" type="button">Audio</button>
+            <button data-add-type="embed" type="button">Embed</button>
+            <button data-add-type="file" type="button">Fichier</button>
+          </div>
+        </section>
+
+        <section id="menu-media" class="sidebar-section sidebar-menu-panel" hidden>
+          <h2>Bibliotheque media</h2>
+          <div class="section-headline media-headline">
+            <h3>Sources media/</h3>
+            <div class="media-toolbar">
+              <div class="media-view-toggle" role="group" aria-label="Affichage de la bibliotheque media">
+                <button id="media-view-list" type="button" class="secondary">Liste</button>
+                <button id="media-view-grid" type="button" class="secondary">Vignettes</button>
+              </div>
+              <select id="media-sort" class="media-sort" aria-label="Trier les medias">
+                <option value="name-asc">Nom A-Z</option>
+                <option value="name-desc">Nom Z-A</option>
+                <option value="added-desc">Ajout recent</option>
+                <option value="added-asc">Ajout ancien</option>
+              </select>
+              <button id="refresh-media-library" type="button" class="secondary">Actualiser</button>
+            </div>
+          </div>
+          <div id="media-library" class="media-library">
+            <p class="status-text">Chargement des medias...</p>
+          </div>
+          <p class="status-text">
+            Clique sur un media pour l inserer, ou fais-le glisser sur la page.
+          </p>
+        </section>
+
+        <section id="menu-selection" class="sidebar-section sidebar-menu-panel" hidden>
+          <div class="section-headline">
+            <h2>Selection</h2>
+            <button id="delete-element" type="button" class="secondary">Supprimer</button>
+          </div>
+          <div id="selection-empty" class="empty-note">
+            Selectionne un element sur la page pour regler sa position, sa taille et son contenu.
+          </div>
+          <div id="selection-panel" class="field-stack is-hidden">
+            <div class="inline-actions">
+              <button id="bring-forward" type="button" class="secondary">Devant</button>
+              <button id="send-backward" type="button" class="secondary">Derrière</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="menu-layers" class="sidebar-section sidebar-menu-panel" hidden>
+          <h2>Elements</h2>
+          <div id="layers-list" class="layers-list"></div>
+        </section>
+
+        <section id="menu-actions" class="sidebar-section sidebar-menu-panel sidebar-actions" hidden>
+          <h2>Import / Export</h2>
+          <button id="new-empty-page" type="button" class="secondary">Nouvelle page vide</button>
+          <button id="export-web-package" type="button">Exporter pour le web</button>
+          <button id="export-course-json" type="button">Exporter course.json</button>
+          <button id="export-version-json" type="button" class="secondary">Exporter version horodatee</button>
+          <label class="file-trigger">
+            <span>Importer JSON</span>
+            <input id="import-json" type="file" accept="application/json" />
+          </label>
+          <button id="reset-demo" type="button" class="secondary">Charger la demo</button>
+        </section>
+
+        <section id="menu-help" class="sidebar-section sidebar-menu-panel sidebar-help" hidden>
+          <h2>Serveur</h2>
+          <p class="status-text">
+            Depuis le dossier <code>outil-presentation-cours</code>, lance:
+          </p>
+          <pre class="help-code"><code>npm run serve</code></pre>
+          <p class="status-text">
+            Puis ouvre <code>http://127.0.0.1:4173/index.html</code>
+          </p>
+          <p class="status-text">
+            Vue presentation: <code>http://127.0.0.1:4173/presentation.html</code>
+          </p>
+        </section>
+        <p id="status-text" class="status-text sidebar-menu-status" role="status"></p>
+      </aside>
+
+      <div
+        id="sidebar-resizer"
+        class="sidebar-resizer"
+        role="separator"
+        aria-orientation="vertical"
+        aria-label="Redimensionner la colonne de gauche"
+      ></div>
+
+      <button id="show-sidebar" type="button" class="show-sidebar secondary is-hidden">Panneau</button>
+
+      <main class="workspace">
+        <header class="workspace-bar">
+          <div class="workspace-meta">
+            <span id="page-size-label">1200 x 3200</span>
+            <span id="page-scale-label">100%</span>
+          </div>
+        </header>
+
+        <div id="workspace-scroll" class="workspace-scroll">
+          <div id="page-stage" class="page-stage">
+            <div id="page-canvas" class="page-surface"></div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

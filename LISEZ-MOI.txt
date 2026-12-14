@@ -1,0 +1,52 @@
+OUTIL DE PRESENTATION SCROLLABLE
+================================
+
+PREMIER LANCEMENT
+
+1. Installe Node.js si necessaire : https://nodejs.org/fr/download
+2. Sur Mac, double-clique sur LANCER-MAC.command.
+3. Sur Windows, double-clique sur LANCER-WINDOWS.bat.
+4. L outil s ouvre dans le navigateur a l adresse :
+   http://127.0.0.1:4173/index.html
+
+Si macOS bloque le lanceur au premier demarrage :
+- fais un clic droit sur LANCER-MAC.command ;
+- choisis Ouvrir ;
+- confirme avec Ouvrir.
+
+Si Safari indique qu il ne peut pas se connecter au serveur :
+- garde la fenetre du terminal ouverte ;
+- relance LANCER-MAC.command avec un clic droit puis Ouvrir ;
+- attends le message "Serveur pret" avant d utiliser la page ;
+- si le serveur echoue, copie le message reste visible dans le terminal.
+
+UTILISER DES MEDIAS
+
+Place les images, videos, sons et PDF dans le dossier media, puis clique sur
+Actualiser dans la Bibliotheque media. Le champ Chemin du dossier peut rester
+vide lorsque tu utilises le dossier media fourni avec l outil.
+
+Pour proposer un STL, un OBJ ou un autre document au telechargement,
+clique sur le fichier dans la bibliotheque ou glisse-le sur la page.
+Tu peux aussi ajouter un bloc Fichier et choisir sa source dans Selection
+> Informations. En presentation, un clic telecharge le fichier local.
+L export web inclut ce fichier dans media/. Une adresse externe ouvre
+le site d origine, qui decide si le fichier est affiche ou telecharge.
+
+SAUVEGARDER LE TRAVAIL
+
+- Le travail en cours est conserve dans le navigateur.
+- Commande + S sur Mac ou Controle + S sur Windows permet d enregistrer le JSON.
+- Le bouton Exporter pour le web genere un ZIP autonome sans les notes de
+  presentation. Ce ZIP contient index.html, course.json, media et fonts.
+
+PUBLIER
+
+Decompresse le ZIP exporte puis envoie le dossier obtenu sur un serveur web.
+Le fichier index.html est la page a ouvrir.
+
+ARRETER L OUTIL
+
+Ferme la fenetre du terminal ouverte par le lanceur. Si necessaire, utilise
+Controle + C dans cette fenetre avant de la fermer.
+
